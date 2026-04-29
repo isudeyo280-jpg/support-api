@@ -1,0 +1,14 @@
+{
+  "name": "support-api",
+  "version": "1.0.0",
+  "description": "telegram support api",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required'"
+  },
+  "devDependencies": {
+    "netlify-cli": "latest"
+  }
+}
